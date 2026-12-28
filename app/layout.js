@@ -10,14 +10,14 @@ const DESCRIPTION =
   "PokerBench 솔버 데이터로 훈련하고, 핸드랩으로 복기하고, 9맥스 캐주얼 라운지에서 플레이하는 홀덤 연구소.";
 
 export const metadata = {
-  metadataBase: new URL("https://holdem-lab-vr2s.vercel.app"),
+  metadataBase: new URL("https://eatplaypoker.vercel.app"),
   title: { default: `${SITE} · 홀덤 연구소 & 라운지`, template: `%s · ${SITE}` },
   description: DESCRIPTION,
   icons: { icon: "/favicon.svg" },
   openGraph: {
     title: `${SITE} · 홀덤 연구소 & 라운지`,
     description: DESCRIPTION,
-    url: "https://holdem-lab-vr2s.vercel.app",
+    url: "https://eatplaypoker.vercel.app",
     siteName: SITE,
     locale: "ko_KR",
     type: "website"
