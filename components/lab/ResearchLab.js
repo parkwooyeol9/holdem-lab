@@ -54,7 +54,7 @@ export default function ResearchLab({ start, go, answered, correct, reviewQueue 
         <NoteNav page="home" go={go} />
         <header className="section-head">
           <div>
-            <p className="kicker">03 / HOLDEM RESEARCH LAB</p>
+            <p className="kicker">HOLDEM RESEARCH LAB</p>
             <h2>홀덤 연구소</h2>
             <p>좋은 판단에는 근거가 있습니다. 영문 포커 연구를 한국어로 읽고, 솔버 데이터로 확인하고, 다섯 손씩 훈련합니다.</p>
           </div>
@@ -250,37 +250,39 @@ export default function ResearchLab({ start, go, answered, correct, reviewQueue 
 
         <div className="heading-row" id="routine">
           <div>
-            <p className="kicker">BEFORE 12.14 → AFTER 12.19</p>
-            <h3>하노이까지의 연습 루틴</h3>
+            <p className="kicker">DAILY STUDY ROUTINE</p>
+            <h3>홀덤 실전 연습 루틴</h3>
           </div>
         </div>
         <ol className="routine">
           <li>
-            <span>출국 전 · 주 3회</span>
-            <h4>프리플랍 기준선</h4>
+            <span>Step 01 · 기준선</span>
+            <h4>프리플랍 드릴</h4>
             <p>BB 디펜드와 CO/BTN/SB 스틸을 각각 다섯 손씩. 틀리거나 오래 고민한 손은 복습 큐에 쌓입니다.</p>
             <button className="text-button" onClick={() => start("bb-defend", "drill")}>
               BB 디펜드 →
             </button>
           </li>
           <li>
-            <span>출국 전날</span>
-            <h4>챌린지로 마무리</h4>
-            <p>목숨 3개 챌린지로 실수 패턴만 점검합니다. 동행이 있다면 라운지에서 가볍게 손을 맞춰 보세요.</p>
+            <span>Step 02 · 집중 점검</span>
+            <h4>목숨 3개 챌린지</h4>
+            <p>실전 압박을 가정한 챌린지 모드로 자주 틀리는 포지션과 실수 패턴을 점검합니다.</p>
             <button className="text-button" onClick={() => start("all", "challenge")}>
               챌린지 →
             </button>
           </li>
-          <li className="routine-stop">
-            <span>12.15–19 · 대회장</span>
-            <h4>연구소는 닫아 둡니다</h4>
-            <p>QPC는 대회 구역 안에서 전략 자료와 외부 조언을 금지합니다. 라이브 HUD를 포함해 모든 도구는 대회장 밖에서만 쓰세요.</p>
-            <Ext href="https://quadspoker.vn/news/player-guide-qpc-winter">공식 규정 ↗</Ext>
+          <li>
+            <span>Step 03 · 실전 테이블</span>
+            <h4>9맥스 캐주얼 라운지</h4>
+            <p>친구와 함께 앉아 플레이 머니로 9맥스 테이블을 즐기며 배운 라인을 바로 시험해 보세요.</p>
+            <button className="text-button" onClick={() => go("lounge")}>
+              라운지 입장 →
+            </button>
           </li>
           <li>
-            <span>경기 후 · 숙소</span>
-            <h4>핸드랩 복기</h4>
-            <p>기억나는 핸드를 카드·포지션·액션까지 넣어 재구성하고, 전략 노트의 복기 질문에 답해 봅니다.</p>
+            <span>Step 04 · 복기</span>
+            <h4>핸드랩 재구성</h4>
+            <p>기억나는 핸드를 카드·포지션·액션까지 넣어 재구성하고, 솔버 기준선과 비교해 복기합니다.</p>
             <button className="text-button" onClick={() => go("handlab")}>
               핸드랩 →
             </button>

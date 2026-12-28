@@ -5,19 +5,19 @@ import Providers from "@/components/Providers";
 import SiteHeader from "@/components/site/SiteHeader";
 import SiteFooter from "@/components/site/SiteFooter";
 
-const SITE = "VietnamPokerTrip";
+const SITE = "Holdem Lab";
 const DESCRIPTION =
-  "하노이 포커 여행 한 권. QPC Winter 2026 일정과 바이인, 포커 전략 노트, 솔버 데이터로 훈련하고 복기하는 홀덤 연구소, 베트남 문화 가이드.";
+  "PokerBench 솔버 데이터로 훈련하고, 핸드랩으로 복기하고, 9맥스 캐주얼 라운지에서 플레이하는 홀덤 연구소.";
 
 export const metadata = {
-  metadataBase: new URL("https://eatplaypoker.vercel.app"),
-  title: { default: `${SITE} · 하노이 포커 여행`, template: `%s · ${SITE}` },
+  metadataBase: new URL("https://holdem-lab-vr2s.vercel.app"),
+  title: { default: `${SITE} · 홀덤 연구소 & 라운지`, template: `%s · ${SITE}` },
   description: DESCRIPTION,
   icons: { icon: "/favicon.svg" },
   openGraph: {
-    title: `${SITE} · 하노이 포커 여행`,
+    title: `${SITE} · 홀덤 연구소 & 라운지`,
     description: DESCRIPTION,
-    url: "https://eatplaypoker.vercel.app",
+    url: "https://holdem-lab-vr2s.vercel.app",
     siteName: SITE,
     locale: "ko_KR",
     type: "website"

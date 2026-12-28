@@ -24,7 +24,7 @@ export default function Strategy() {
     <section id="strategy" className="panel">
       <header className="section-head">
         <div>
-          <p className="kicker">02 / POKER PLAYBOOK</p>
+          <p className="kicker">POKER PLAYBOOK</p>
           <h2>포커 전략 노트</h2>
           <p>라이브 MTT에서 검토한 의사결정과 온라인에서 검증할 가설</p>
         </div>
@@ -122,8 +122,7 @@ export default function Strategy() {
         </article>
       </div>
       <p className="note">
-        전략 노트는 사전 공부와 경기 후 복기용입니다. QPC는 대회 구역 내 전략 자료와 외부 조언 사용을 금지합니다.{" "}
-        <Ext href="https://quadspoker.vn/news/player-guide-qpc-winter">공식 규정 ↗</Ext>
+        전략 노트는 사전 공부와 경기 후 복기용입니다. 오프라인 대회 규정상 경기 중 전략 자료와 외부 조언 사용은 금지됩니다.
       </p>
     </section>
       </main>

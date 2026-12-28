@@ -132,7 +132,7 @@ export default function Reads({ go }) {
             </Ext>
           </div>
         </div>
-        <p className="note">QPC는 대회 구역 안에서 전략 자료 사용을 금지합니다. 관찰 메모는 머리로 하고, 기록과 태깅은 대회장 밖에서 하세요.</p>
+        <p className="note">오프라인 토너먼트 규정상 경기 중 전략 자료나 외부 도구 사용은 금지됩니다. 관찰 메모는 머리로 정리하고, 기록과 태깅은 경기 밖에서 활용하세요.</p>
       </section>
     </main>
   );
